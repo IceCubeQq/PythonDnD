@@ -1,0 +1,2674 @@
+[
+  {
+    "name": "Aboleth",
+    "hit_points": 135,
+    "type": "aberration",
+    "size": "Large",
+    "strength": 21,
+    "dexterity": 9
+  },
+  {
+    "name": "Acolyte",
+    "hit_points": 9,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 10
+  },
+  {
+    "name": "Adult Black Dragon",
+    "hit_points": 195,
+    "type": "dragon",
+    "size": "Huge",
+    "strength": 23,
+    "dexterity": 14
+  },
+  {
+    "name": "Adult Blue Dragon",
+    "hit_points": 225,
+    "type": "dragon",
+    "size": "Huge",
+    "strength": 25,
+    "dexterity": 10
+  },
+  {
+    "name": "Adult Brass Dragon",
+    "hit_points": 172,
+    "type": "dragon",
+    "size": "Huge",
+    "strength": 23,
+    "dexterity": 10
+  },
+  {
+    "name": "Adult Bronze Dragon",
+    "hit_points": 212,
+    "type": "dragon",
+    "size": "Huge",
+    "strength": 25,
+    "dexterity": 10
+  },
+  {
+    "name": "Adult Copper Dragon",
+    "hit_points": 184,
+    "type": "dragon",
+    "size": "Huge",
+    "strength": 23,
+    "dexterity": 12
+  },
+  {
+    "name": "Adult Gold Dragon",
+    "hit_points": 256,
+    "type": "dragon",
+    "size": "Huge",
+    "strength": 27,
+    "dexterity": 14
+  },
+  {
+    "name": "Adult Green Dragon",
+    "hit_points": 207,
+    "type": "dragon",
+    "size": "Huge",
+    "strength": 23,
+    "dexterity": 12
+  },
+  {
+    "name": "Adult Red Dragon",
+    "hit_points": 256,
+    "type": "dragon",
+    "size": "Huge",
+    "strength": 27,
+    "dexterity": 10
+  },
+  {
+    "name": "Adult Silver Dragon",
+    "hit_points": 243,
+    "type": "dragon",
+    "size": "Huge",
+    "strength": 27,
+    "dexterity": 10
+  },
+  {
+    "name": "Adult White Dragon",
+    "hit_points": 200,
+    "type": "dragon",
+    "size": "Huge",
+    "strength": 22,
+    "dexterity": 10
+  },
+  {
+    "name": "Air Elemental",
+    "hit_points": 90,
+    "type": "elemental",
+    "size": "Large",
+    "strength": 14,
+    "dexterity": 20
+  },
+  {
+    "name": "Ancient Black Dragon",
+    "hit_points": 367,
+    "type": "dragon",
+    "size": "Gargantuan",
+    "strength": 27,
+    "dexterity": 14
+  },
+  {
+    "name": "Ancient Blue Dragon",
+    "hit_points": 481,
+    "type": "dragon",
+    "size": "Gargantuan",
+    "strength": 29,
+    "dexterity": 10
+  },
+  {
+    "name": "Ancient Brass Dragon",
+    "hit_points": 297,
+    "type": "dragon",
+    "size": "Gargantuan",
+    "strength": 27,
+    "dexterity": 10
+  },
+  {
+    "name": "Ancient Bronze Dragon",
+    "hit_points": 444,
+    "type": "dragon",
+    "size": "Gargantuan",
+    "strength": 29,
+    "dexterity": 10
+  },
+  {
+    "name": "Ancient Copper Dragon",
+    "hit_points": 350,
+    "type": "dragon",
+    "size": "Gargantuan",
+    "strength": 27,
+    "dexterity": 12
+  },
+  {
+    "name": "Ancient Gold Dragon",
+    "hit_points": 546,
+    "type": "dragon",
+    "size": "Gargantuan",
+    "strength": 30,
+    "dexterity": 14
+  },
+  {
+    "name": "Ancient Green Dragon",
+    "hit_points": 385,
+    "type": "dragon",
+    "size": "Gargantuan",
+    "strength": 27,
+    "dexterity": 12
+  },
+  {
+    "name": "Ancient Red Dragon",
+    "hit_points": 546,
+    "type": "dragon",
+    "size": "Gargantuan",
+    "strength": 30,
+    "dexterity": 10
+  },
+  {
+    "name": "Ancient Silver Dragon",
+    "hit_points": 487,
+    "type": "dragon",
+    "size": "Gargantuan",
+    "strength": 30,
+    "dexterity": 10
+  },
+  {
+    "name": "Ancient White Dragon",
+    "hit_points": 333,
+    "type": "dragon",
+    "size": "Gargantuan",
+    "strength": 26,
+    "dexterity": 10
+  },
+  {
+    "name": "Androsphinx",
+    "hit_points": 199,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 22,
+    "dexterity": 10
+  },
+  {
+    "name": "Animated Armor",
+    "hit_points": 33,
+    "type": "construct",
+    "size": "Medium",
+    "strength": 14,
+    "dexterity": 11
+  },
+  {
+    "name": "Ankheg",
+    "hit_points": 39,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 17,
+    "dexterity": 11
+  },
+  {
+    "name": "Ape",
+    "hit_points": 19,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 16,
+    "dexterity": 14
+  },
+  {
+    "name": "Archmage",
+    "hit_points": 99,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 14
+  },
+  {
+    "name": "Assassin",
+    "hit_points": 78,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 11,
+    "dexterity": 16
+  },
+  {
+    "name": "Awakened Shrub",
+    "hit_points": 10,
+    "type": "plant",
+    "size": "Small",
+    "strength": 3,
+    "dexterity": 8
+  },
+  {
+    "name": "Awakened Tree",
+    "hit_points": 59,
+    "type": "plant",
+    "size": "Huge",
+    "strength": 19,
+    "dexterity": 6
+  },
+  {
+    "name": "Axe Beak",
+    "hit_points": 19,
+    "type": "beast",
+    "size": "Large",
+    "strength": 14,
+    "dexterity": 12
+  },
+  {
+    "name": "Azer",
+    "hit_points": 39,
+    "type": "elemental",
+    "size": "Medium",
+    "strength": 17,
+    "dexterity": 12
+  },
+  {
+    "name": "Baboon",
+    "hit_points": 3,
+    "type": "beast",
+    "size": "Small",
+    "strength": 8,
+    "dexterity": 14
+  },
+  {
+    "name": "Badger",
+    "hit_points": 3,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 4,
+    "dexterity": 11
+  },
+  {
+    "name": "Balor",
+    "hit_points": 262,
+    "type": "fiend",
+    "size": "Huge",
+    "strength": 26,
+    "dexterity": 15
+  },
+  {
+    "name": "Bandit",
+    "hit_points": 11,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 11,
+    "dexterity": 12
+  },
+  {
+    "name": "Bandit Captain",
+    "hit_points": 65,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 15,
+    "dexterity": 16
+  },
+  {
+    "name": "Barbed Devil",
+    "hit_points": 110,
+    "type": "fiend",
+    "size": "Medium",
+    "strength": 16,
+    "dexterity": 17
+  },
+  {
+    "name": "Basilisk",
+    "hit_points": 52,
+    "type": "monstrosity",
+    "size": "Medium",
+    "strength": 16,
+    "dexterity": 8
+  },
+  {
+    "name": "Bat",
+    "hit_points": 1,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 2,
+    "dexterity": 15
+  },
+  {
+    "name": "Bearded Devil",
+    "hit_points": 52,
+    "type": "fiend",
+    "size": "Medium",
+    "strength": 16,
+    "dexterity": 15
+  },
+  {
+    "name": "Behir",
+    "hit_points": 168,
+    "type": "monstrosity",
+    "size": "Huge",
+    "strength": 23,
+    "dexterity": 16
+  },
+  {
+    "name": "Berserker",
+    "hit_points": 67,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 16,
+    "dexterity": 12
+  },
+  {
+    "name": "Black Bear",
+    "hit_points": 19,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 15,
+    "dexterity": 10
+  },
+  {
+    "name": "Black Dragon Wyrmling",
+    "hit_points": 33,
+    "type": "dragon",
+    "size": "Medium",
+    "strength": 15,
+    "dexterity": 14
+  },
+  {
+    "name": "Black Pudding",
+    "hit_points": 85,
+    "type": "ooze",
+    "size": "Large",
+    "strength": 16,
+    "dexterity": 5
+  },
+  {
+    "name": "Blink Dog",
+    "hit_points": 22,
+    "type": "fey",
+    "size": "Medium",
+    "strength": 12,
+    "dexterity": 17
+  },
+  {
+    "name": "Blood Hawk",
+    "hit_points": 7,
+    "type": "beast",
+    "size": "Small",
+    "strength": 6,
+    "dexterity": 14
+  },
+  {
+    "name": "Blue Dragon Wyrmling",
+    "hit_points": 52,
+    "type": "dragon",
+    "size": "Medium",
+    "strength": 17,
+    "dexterity": 10
+  },
+  {
+    "name": "Boar",
+    "hit_points": 11,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 13,
+    "dexterity": 11
+  },
+  {
+    "name": "Bone Devil",
+    "hit_points": 142,
+    "type": "fiend",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 16
+  },
+  {
+    "name": "Brass Dragon Wyrmling",
+    "hit_points": 16,
+    "type": "dragon",
+    "size": "Medium",
+    "strength": 15,
+    "dexterity": 10
+  },
+  {
+    "name": "Bronze Dragon Wyrmling",
+    "hit_points": 32,
+    "type": "dragon",
+    "size": "Medium",
+    "strength": 17,
+    "dexterity": 10
+  },
+  {
+    "name": "Brown Bear",
+    "hit_points": 34,
+    "type": "beast",
+    "size": "Large",
+    "strength": 19,
+    "dexterity": 10
+  },
+  {
+    "name": "Bugbear",
+    "hit_points": 27,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 15,
+    "dexterity": 14
+  },
+  {
+    "name": "Bulette",
+    "hit_points": 94,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 19,
+    "dexterity": 11
+  },
+  {
+    "name": "Camel",
+    "hit_points": 15,
+    "type": "beast",
+    "size": "Large",
+    "strength": 16,
+    "dexterity": 8
+  },
+  {
+    "name": "Cat",
+    "hit_points": 2,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 3,
+    "dexterity": 15
+  },
+  {
+    "name": "Centaur",
+    "hit_points": 45,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 14
+  },
+  {
+    "name": "Chain Devil",
+    "hit_points": 85,
+    "type": "fiend",
+    "size": "Medium",
+    "strength": 18,
+    "dexterity": 15
+  },
+  {
+    "name": "Chimera",
+    "hit_points": 114,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 19,
+    "dexterity": 11
+  },
+  {
+    "name": "Chuul",
+    "hit_points": 93,
+    "type": "aberration",
+    "size": "Large",
+    "strength": 19,
+    "dexterity": 10
+  },
+  {
+    "name": "Clay Golem",
+    "hit_points": 133,
+    "type": "construct",
+    "size": "Large",
+    "strength": 20,
+    "dexterity": 9
+  },
+  {
+    "name": "Cloaker",
+    "hit_points": 78,
+    "type": "aberration",
+    "size": "Large",
+    "strength": 17,
+    "dexterity": 15
+  },
+  {
+    "name": "Cloud Giant",
+    "hit_points": 200,
+    "type": "giant",
+    "size": "Huge",
+    "strength": 27,
+    "dexterity": 10
+  },
+  {
+    "name": "Cockatrice",
+    "hit_points": 27,
+    "type": "monstrosity",
+    "size": "Small",
+    "strength": 6,
+    "dexterity": 12
+  },
+  {
+    "name": "Commoner",
+    "hit_points": 4,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 10
+  },
+  {
+    "name": "Constrictor Snake",
+    "hit_points": 13,
+    "type": "beast",
+    "size": "Large",
+    "strength": 15,
+    "dexterity": 14
+  },
+  {
+    "name": "Copper Dragon Wyrmling",
+    "hit_points": 22,
+    "type": "dragon",
+    "size": "Medium",
+    "strength": 15,
+    "dexterity": 12
+  },
+  {
+    "name": "Couatl",
+    "hit_points": 97,
+    "type": "celestial",
+    "size": "Medium",
+    "strength": 16,
+    "dexterity": 20
+  },
+  {
+    "name": "Crab",
+    "hit_points": 2,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 2,
+    "dexterity": 11
+  },
+  {
+    "name": "Crocodile",
+    "hit_points": 19,
+    "type": "beast",
+    "size": "Large",
+    "strength": 15,
+    "dexterity": 10
+  },
+  {
+    "name": "Cult Fanatic",
+    "hit_points": 22,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 11,
+    "dexterity": 14
+  },
+  {
+    "name": "Cultist",
+    "hit_points": 9,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 11,
+    "dexterity": 12
+  },
+  {
+    "name": "Darkmantle",
+    "hit_points": 22,
+    "type": "monstrosity",
+    "size": "Small",
+    "strength": 16,
+    "dexterity": 12
+  },
+  {
+    "name": "Death Dog",
+    "hit_points": 39,
+    "type": "monstrosity",
+    "size": "Medium",
+    "strength": 15,
+    "dexterity": 14
+  },
+  {
+    "name": "Deep Gnome (Svirfneblin)",
+    "hit_points": 16,
+    "type": "humanoid",
+    "size": "Small",
+    "strength": 15,
+    "dexterity": 14
+  },
+  {
+    "name": "Deer",
+    "hit_points": 4,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 11,
+    "dexterity": 16
+  },
+  {
+    "name": "Deva",
+    "hit_points": 136,
+    "type": "celestial",
+    "size": "Medium",
+    "strength": 18,
+    "dexterity": 18
+  },
+  {
+    "name": "Dire Wolf",
+    "hit_points": 37,
+    "type": "beast",
+    "size": "Large",
+    "strength": 17,
+    "dexterity": 15
+  },
+  {
+    "name": "Djinni",
+    "hit_points": 161,
+    "type": "elemental",
+    "size": "Large",
+    "strength": 21,
+    "dexterity": 15
+  },
+  {
+    "name": "Doppelganger",
+    "hit_points": 52,
+    "type": "monstrosity",
+    "size": "Medium",
+    "strength": 11,
+    "dexterity": 18
+  },
+  {
+    "name": "Draft Horse",
+    "hit_points": 19,
+    "type": "beast",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 10
+  },
+  {
+    "name": "Dragon Turtle",
+    "hit_points": 341,
+    "type": "dragon",
+    "size": "Gargantuan",
+    "strength": 25,
+    "dexterity": 10
+  },
+  {
+    "name": "Dretch",
+    "hit_points": 18,
+    "type": "fiend",
+    "size": "Small",
+    "strength": 11,
+    "dexterity": 11
+  },
+  {
+    "name": "Drider",
+    "hit_points": 123,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 16,
+    "dexterity": 16
+  },
+  {
+    "name": "Drow",
+    "hit_points": 13,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 14
+  },
+  {
+    "name": "Druid",
+    "hit_points": 27,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 12
+  },
+  {
+    "name": "Dryad",
+    "hit_points": 22,
+    "type": "fey",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 12
+  },
+  {
+    "name": "Duergar",
+    "hit_points": 26,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 14,
+    "dexterity": 11
+  },
+  {
+    "name": "Dust Mephit",
+    "hit_points": 17,
+    "type": "elemental",
+    "size": "Small",
+    "strength": 5,
+    "dexterity": 14
+  },
+  {
+    "name": "Eagle",
+    "hit_points": 3,
+    "type": "beast",
+    "size": "Small",
+    "strength": 6,
+    "dexterity": 15
+  },
+  {
+    "name": "Earth Elemental",
+    "hit_points": 126,
+    "type": "elemental",
+    "size": "Large",
+    "strength": 20,
+    "dexterity": 8
+  },
+  {
+    "name": "Efreeti",
+    "hit_points": 200,
+    "type": "elemental",
+    "size": "Large",
+    "strength": 22,
+    "dexterity": 12
+  },
+  {
+    "name": "Elephant",
+    "hit_points": 76,
+    "type": "beast",
+    "size": "Huge",
+    "strength": 22,
+    "dexterity": 9
+  },
+  {
+    "name": "Elk",
+    "hit_points": 13,
+    "type": "beast",
+    "size": "Large",
+    "strength": 16,
+    "dexterity": 10
+  },
+  {
+    "name": "Erinyes",
+    "hit_points": 153,
+    "type": "fiend",
+    "size": "Medium",
+    "strength": 18,
+    "dexterity": 16
+  },
+  {
+    "name": "Ettercap",
+    "hit_points": 44,
+    "type": "monstrosity",
+    "size": "Medium",
+    "strength": 14,
+    "dexterity": 15
+  },
+  {
+    "name": "Ettin",
+    "hit_points": 85,
+    "type": "giant",
+    "size": "Large",
+    "strength": 21,
+    "dexterity": 8
+  },
+  {
+    "name": "Fire Elemental",
+    "hit_points": 102,
+    "type": "elemental",
+    "size": "Large",
+    "strength": 10,
+    "dexterity": 17
+  },
+  {
+    "name": "Fire Giant",
+    "hit_points": 162,
+    "type": "giant",
+    "size": "Huge",
+    "strength": 25,
+    "dexterity": 9
+  },
+  {
+    "name": "Flesh Golem",
+    "hit_points": 93,
+    "type": "construct",
+    "size": "Medium",
+    "strength": 19,
+    "dexterity": 9
+  },
+  {
+    "name": "Flying Snake",
+    "hit_points": 5,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 4,
+    "dexterity": 18
+  },
+  {
+    "name": "Flying Sword",
+    "hit_points": 17,
+    "type": "construct",
+    "size": "Small",
+    "strength": 12,
+    "dexterity": 15
+  },
+  {
+    "name": "Frog",
+    "hit_points": 1,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 1,
+    "dexterity": 13
+  },
+  {
+    "name": "Frost Giant",
+    "hit_points": 138,
+    "type": "giant",
+    "size": "Huge",
+    "strength": 23,
+    "dexterity": 9
+  },
+  {
+    "name": "Gargoyle",
+    "hit_points": 52,
+    "type": "elemental",
+    "size": "Medium",
+    "strength": 15,
+    "dexterity": 11
+  },
+  {
+    "name": "Gelatinous Cube",
+    "hit_points": 84,
+    "type": "ooze",
+    "size": "Large",
+    "strength": 14,
+    "dexterity": 3
+  },
+  {
+    "name": "Ghast",
+    "hit_points": 36,
+    "type": "undead",
+    "size": "Medium",
+    "strength": 16,
+    "dexterity": 17
+  },
+  {
+    "name": "Ghost",
+    "hit_points": 45,
+    "type": "undead",
+    "size": "Medium",
+    "strength": 7,
+    "dexterity": 13
+  },
+  {
+    "name": "Ghoul",
+    "hit_points": 22,
+    "type": "undead",
+    "size": "Medium",
+    "strength": 13,
+    "dexterity": 15
+  },
+  {
+    "name": "Giant Ape",
+    "hit_points": 157,
+    "type": "beast",
+    "size": "Huge",
+    "strength": 23,
+    "dexterity": 14
+  },
+  {
+    "name": "Giant Badger",
+    "hit_points": 13,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 13,
+    "dexterity": 10
+  },
+  {
+    "name": "Giant Bat",
+    "hit_points": 22,
+    "type": "beast",
+    "size": "Large",
+    "strength": 15,
+    "dexterity": 16
+  },
+  {
+    "name": "Giant Boar",
+    "hit_points": 42,
+    "type": "beast",
+    "size": "Large",
+    "strength": 17,
+    "dexterity": 10
+  },
+  {
+    "name": "Giant Centipede",
+    "hit_points": 4,
+    "type": "beast",
+    "size": "Small",
+    "strength": 5,
+    "dexterity": 14
+  },
+  {
+    "name": "Giant Constrictor Snake",
+    "hit_points": 60,
+    "type": "beast",
+    "size": "Huge",
+    "strength": 19,
+    "dexterity": 14
+  },
+  {
+    "name": "Giant Crab",
+    "hit_points": 13,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 13,
+    "dexterity": 15
+  },
+  {
+    "name": "Giant Crocodile",
+    "hit_points": 85,
+    "type": "beast",
+    "size": "Huge",
+    "strength": 21,
+    "dexterity": 9
+  },
+  {
+    "name": "Giant Eagle",
+    "hit_points": 26,
+    "type": "beast",
+    "size": "Large",
+    "strength": 16,
+    "dexterity": 17
+  },
+  {
+    "name": "Giant Elk",
+    "hit_points": 42,
+    "type": "beast",
+    "size": "Huge",
+    "strength": 19,
+    "dexterity": 16
+  },
+  {
+    "name": "Giant Fire Beetle",
+    "hit_points": 4,
+    "type": "beast",
+    "size": "Small",
+    "strength": 8,
+    "dexterity": 10
+  },
+  {
+    "name": "Giant Frog",
+    "hit_points": 18,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 12,
+    "dexterity": 13
+  },
+  {
+    "name": "Giant Goat",
+    "hit_points": 19,
+    "type": "beast",
+    "size": "Large",
+    "strength": 17,
+    "dexterity": 11
+  },
+  {
+    "name": "Giant Hyena",
+    "hit_points": 45,
+    "type": "beast",
+    "size": "Large",
+    "strength": 16,
+    "dexterity": 14
+  },
+  {
+    "name": "Giant Lizard",
+    "hit_points": 19,
+    "type": "beast",
+    "size": "Large",
+    "strength": 15,
+    "dexterity": 12
+  },
+  {
+    "name": "Giant Octopus",
+    "hit_points": 52,
+    "type": "beast",
+    "size": "Large",
+    "strength": 17,
+    "dexterity": 13
+  },
+  {
+    "name": "Giant Owl",
+    "hit_points": 19,
+    "type": "beast",
+    "size": "Large",
+    "strength": 13,
+    "dexterity": 15
+  },
+  {
+    "name": "Giant Poisonous Snake",
+    "hit_points": 11,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 18
+  },
+  {
+    "name": "Giant Rat",
+    "hit_points": 7,
+    "type": "beast",
+    "size": "Small",
+    "strength": 7,
+    "dexterity": 15
+  },
+  {
+    "name": "Giant Rat (Diseased)",
+    "hit_points": 7,
+    "type": "beast",
+    "size": "Small",
+    "strength": 7,
+    "dexterity": 15
+  },
+  {
+    "name": "Giant Scorpion",
+    "hit_points": 52,
+    "type": "beast",
+    "size": "Large",
+    "strength": 15,
+    "dexterity": 13
+  },
+  {
+    "name": "Giant Sea Horse",
+    "hit_points": 16,
+    "type": "beast",
+    "size": "Large",
+    "strength": 12,
+    "dexterity": 15
+  },
+  {
+    "name": "Giant Shark",
+    "hit_points": 126,
+    "type": "beast",
+    "size": "Huge",
+    "strength": 23,
+    "dexterity": 11
+  },
+  {
+    "name": "Giant Spider",
+    "hit_points": 26,
+    "type": "beast",
+    "size": "Large",
+    "strength": 14,
+    "dexterity": 16
+  },
+  {
+    "name": "Giant Toad",
+    "hit_points": 39,
+    "type": "beast",
+    "size": "Large",
+    "strength": 15,
+    "dexterity": 13
+  },
+  {
+    "name": "Giant Vulture",
+    "hit_points": 22,
+    "type": "beast",
+    "size": "Large",
+    "strength": 15,
+    "dexterity": 10
+  },
+  {
+    "name": "Giant Wasp",
+    "hit_points": 13,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 14
+  },
+  {
+    "name": "Giant Weasel",
+    "hit_points": 9,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 11,
+    "dexterity": 16
+  },
+  {
+    "name": "Giant Wolf Spider",
+    "hit_points": 11,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 12,
+    "dexterity": 16
+  },
+  {
+    "name": "Gibbering Mouther",
+    "hit_points": 67,
+    "type": "aberration",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 8
+  },
+  {
+    "name": "Glabrezu",
+    "hit_points": 157,
+    "type": "fiend",
+    "size": "Large",
+    "strength": 20,
+    "dexterity": 15
+  },
+  {
+    "name": "Gladiator",
+    "hit_points": 112,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 18,
+    "dexterity": 15
+  },
+  {
+    "name": "Gnoll",
+    "hit_points": 22,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 14,
+    "dexterity": 12
+  },
+  {
+    "name": "Goat",
+    "hit_points": 4,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 12,
+    "dexterity": 10
+  },
+  {
+    "name": "Goblin",
+    "hit_points": 7,
+    "type": "humanoid",
+    "size": "Small",
+    "strength": 8,
+    "dexterity": 14
+  },
+  {
+    "name": "Gold Dragon Wyrmling",
+    "hit_points": 60,
+    "type": "dragon",
+    "size": "Medium",
+    "strength": 19,
+    "dexterity": 14
+  },
+  {
+    "name": "Gorgon",
+    "hit_points": 114,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 20,
+    "dexterity": 11
+  },
+  {
+    "name": "Gray Ooze",
+    "hit_points": 22,
+    "type": "ooze",
+    "size": "Medium",
+    "strength": 12,
+    "dexterity": 6
+  },
+  {
+    "name": "Green Dragon Wyrmling",
+    "hit_points": 38,
+    "type": "dragon",
+    "size": "Medium",
+    "strength": 15,
+    "dexterity": 12
+  },
+  {
+    "name": "Green Hag",
+    "hit_points": 82,
+    "type": "fey",
+    "size": "Medium",
+    "strength": 18,
+    "dexterity": 12
+  },
+  {
+    "name": "Grick",
+    "hit_points": 27,
+    "type": "monstrosity",
+    "size": "Medium",
+    "strength": 14,
+    "dexterity": 14
+  },
+  {
+    "name": "Griffon",
+    "hit_points": 59,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 15
+  },
+  {
+    "name": "Grimlock",
+    "hit_points": 11,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 16,
+    "dexterity": 12
+  },
+  {
+    "name": "Guard",
+    "hit_points": 11,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 13,
+    "dexterity": 12
+  },
+  {
+    "name": "Guardian Naga",
+    "hit_points": 127,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 19,
+    "dexterity": 18
+  },
+  {
+    "name": "Gynosphinx",
+    "hit_points": 136,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 15
+  },
+  {
+    "name": "Half-Red Dragon Veteran",
+    "hit_points": 65,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 16,
+    "dexterity": 13
+  },
+  {
+    "name": "Harpy",
+    "hit_points": 38,
+    "type": "monstrosity",
+    "size": "Medium",
+    "strength": 12,
+    "dexterity": 13
+  },
+  {
+    "name": "Hawk",
+    "hit_points": 1,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 5,
+    "dexterity": 16
+  },
+  {
+    "name": "Hell Hound",
+    "hit_points": 45,
+    "type": "fiend",
+    "size": "Medium",
+    "strength": 17,
+    "dexterity": 12
+  },
+  {
+    "name": "Hezrou",
+    "hit_points": 136,
+    "type": "fiend",
+    "size": "Large",
+    "strength": 19,
+    "dexterity": 17
+  },
+  {
+    "name": "Hill Giant",
+    "hit_points": 105,
+    "type": "giant",
+    "size": "Huge",
+    "strength": 21,
+    "dexterity": 8
+  },
+  {
+    "name": "Hippogriff",
+    "hit_points": 19,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 17,
+    "dexterity": 13
+  },
+  {
+    "name": "Hobgoblin",
+    "hit_points": 11,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 13,
+    "dexterity": 12
+  },
+  {
+    "name": "Homunculus",
+    "hit_points": 5,
+    "type": "construct",
+    "size": "Tiny",
+    "strength": 4,
+    "dexterity": 15
+  },
+  {
+    "name": "Horned Devil",
+    "hit_points": 178,
+    "type": "fiend",
+    "size": "Large",
+    "strength": 22,
+    "dexterity": 17
+  },
+  {
+    "name": "Hunter Shark",
+    "hit_points": 45,
+    "type": "beast",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 13
+  },
+  {
+    "name": "Hydra",
+    "hit_points": 172,
+    "type": "monstrosity",
+    "size": "Huge",
+    "strength": 20,
+    "dexterity": 12
+  },
+  {
+    "name": "Hyena",
+    "hit_points": 5,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 11,
+    "dexterity": 13
+  },
+  {
+    "name": "Ice Devil",
+    "hit_points": 180,
+    "type": "fiend",
+    "size": "Large",
+    "strength": 21,
+    "dexterity": 14
+  },
+  {
+    "name": "Ice Mephit",
+    "hit_points": 21,
+    "type": "elemental",
+    "size": "Small",
+    "strength": 7,
+    "dexterity": 13
+  },
+  {
+    "name": "Imp",
+    "hit_points": 10,
+    "type": "fiend",
+    "size": "Tiny",
+    "strength": 6,
+    "dexterity": 17
+  },
+  {
+    "name": "Invisible Stalker",
+    "hit_points": 104,
+    "type": "elemental",
+    "size": "Medium",
+    "strength": 16,
+    "dexterity": 19
+  },
+  {
+    "name": "Iron Golem",
+    "hit_points": 210,
+    "type": "construct",
+    "size": "Large",
+    "strength": 24,
+    "dexterity": 9
+  },
+  {
+    "name": "Jackal",
+    "hit_points": 3,
+    "type": "beast",
+    "size": "Small",
+    "strength": 8,
+    "dexterity": 15
+  },
+  {
+    "name": "Killer Whale",
+    "hit_points": 90,
+    "type": "beast",
+    "size": "Huge",
+    "strength": 19,
+    "dexterity": 10
+  },
+  {
+    "name": "Knight",
+    "hit_points": 52,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 16,
+    "dexterity": 11
+  },
+  {
+    "name": "Kobold",
+    "hit_points": 5,
+    "type": "humanoid",
+    "size": "Small",
+    "strength": 7,
+    "dexterity": 15
+  },
+  {
+    "name": "Kraken",
+    "hit_points": 472,
+    "type": "monstrosity",
+    "size": "Gargantuan",
+    "strength": 30,
+    "dexterity": 11
+  },
+  {
+    "name": "Lamia",
+    "hit_points": 97,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 16,
+    "dexterity": 13
+  },
+  {
+    "name": "Lemure",
+    "hit_points": 13,
+    "type": "fiend",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 5
+  },
+  {
+    "name": "Lich",
+    "hit_points": 135,
+    "type": "undead",
+    "size": "Medium",
+    "strength": 11,
+    "dexterity": 16
+  },
+  {
+    "name": "Lion",
+    "hit_points": 26,
+    "type": "beast",
+    "size": "Large",
+    "strength": 17,
+    "dexterity": 15
+  },
+  {
+    "name": "Lizard",
+    "hit_points": 2,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 2,
+    "dexterity": 11
+  },
+  {
+    "name": "Lizardfolk",
+    "hit_points": 22,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 15,
+    "dexterity": 10
+  },
+  {
+    "name": "Mage",
+    "hit_points": 40,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 9,
+    "dexterity": 14
+  },
+  {
+    "name": "Magma Mephit",
+    "hit_points": 22,
+    "type": "elemental",
+    "size": "Small",
+    "strength": 8,
+    "dexterity": 12
+  },
+  {
+    "name": "Magmin",
+    "hit_points": 9,
+    "type": "elemental",
+    "size": "Small",
+    "strength": 7,
+    "dexterity": 15
+  },
+  {
+    "name": "Mammoth",
+    "hit_points": 126,
+    "type": "beast",
+    "size": "Huge",
+    "strength": 24,
+    "dexterity": 9
+  },
+  {
+    "name": "Manticore",
+    "hit_points": 68,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 17,
+    "dexterity": 16
+  },
+  {
+    "name": "Marilith",
+    "hit_points": 189,
+    "type": "fiend",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 20
+  },
+  {
+    "name": "Mastiff",
+    "hit_points": 5,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 13,
+    "dexterity": 14
+  },
+  {
+    "name": "Medusa",
+    "hit_points": 127,
+    "type": "monstrosity",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 15
+  },
+  {
+    "name": "Merfolk",
+    "hit_points": 11,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 13
+  },
+  {
+    "name": "Merrow",
+    "hit_points": 45,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 10
+  },
+  {
+    "name": "Mimic",
+    "hit_points": 58,
+    "type": "monstrosity",
+    "size": "Medium",
+    "strength": 17,
+    "dexterity": 12
+  },
+  {
+    "name": "Minotaur",
+    "hit_points": 76,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 11
+  },
+  {
+    "name": "Minotaur Skeleton",
+    "hit_points": 67,
+    "type": "undead",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 11
+  },
+  {
+    "name": "Mule",
+    "hit_points": 11,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 14,
+    "dexterity": 10
+  },
+  {
+    "name": "Mummy",
+    "hit_points": 58,
+    "type": "undead",
+    "size": "Medium",
+    "strength": 16,
+    "dexterity": 8
+  },
+  {
+    "name": "Mummy Lord",
+    "hit_points": 97,
+    "type": "undead",
+    "size": "Medium",
+    "strength": 18,
+    "dexterity": 10
+  },
+  {
+    "name": "Nalfeshnee",
+    "hit_points": 184,
+    "type": "fiend",
+    "size": "Large",
+    "strength": 21,
+    "dexterity": 10
+  },
+  {
+    "name": "Night Hag",
+    "hit_points": 112,
+    "type": "fiend",
+    "size": "Medium",
+    "strength": 18,
+    "dexterity": 15
+  },
+  {
+    "name": "Nightmare",
+    "hit_points": 68,
+    "type": "fiend",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 15
+  },
+  {
+    "name": "Noble",
+    "hit_points": 9,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 11,
+    "dexterity": 12
+  },
+  {
+    "name": "Ochre Jelly",
+    "hit_points": 45,
+    "type": "ooze",
+    "size": "Large",
+    "strength": 15,
+    "dexterity": 6
+  },
+  {
+    "name": "Octopus",
+    "hit_points": 3,
+    "type": "beast",
+    "size": "Small",
+    "strength": 4,
+    "dexterity": 15
+  },
+  {
+    "name": "Ogre",
+    "hit_points": 59,
+    "type": "giant",
+    "size": "Large",
+    "strength": 19,
+    "dexterity": 8
+  },
+  {
+    "name": "Ogre Zombie",
+    "hit_points": 85,
+    "type": "undead",
+    "size": "Large",
+    "strength": 19,
+    "dexterity": 6
+  },
+  {
+    "name": "Oni",
+    "hit_points": 110,
+    "type": "giant",
+    "size": "Large",
+    "strength": 19,
+    "dexterity": 11
+  },
+  {
+    "name": "Orc",
+    "hit_points": 15,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 16,
+    "dexterity": 12
+  },
+  {
+    "name": "Otyugh",
+    "hit_points": 114,
+    "type": "aberration",
+    "size": "Large",
+    "strength": 16,
+    "dexterity": 11
+  },
+  {
+    "name": "Owl",
+    "hit_points": 1,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 3,
+    "dexterity": 13
+  },
+  {
+    "name": "Owlbear",
+    "hit_points": 59,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 20,
+    "dexterity": 12
+  },
+  {
+    "name": "Panther",
+    "hit_points": 13,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 14,
+    "dexterity": 15
+  },
+  {
+    "name": "Pegasus",
+    "hit_points": 59,
+    "type": "celestial",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 15
+  },
+  {
+    "name": "Phase Spider",
+    "hit_points": 32,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 15,
+    "dexterity": 15
+  },
+  {
+    "name": "Pit Fiend",
+    "hit_points": 300,
+    "type": "fiend",
+    "size": "Large",
+    "strength": 26,
+    "dexterity": 14
+  },
+  {
+    "name": "Planetar",
+    "hit_points": 200,
+    "type": "celestial",
+    "size": "Large",
+    "strength": 24,
+    "dexterity": 20
+  },
+  {
+    "name": "Plesiosaurus",
+    "hit_points": 68,
+    "type": "beast",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 15
+  },
+  {
+    "name": "Poisonous Snake",
+    "hit_points": 2,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 2,
+    "dexterity": 16
+  },
+  {
+    "name": "Polar Bear",
+    "hit_points": 42,
+    "type": "beast",
+    "size": "Large",
+    "strength": 20,
+    "dexterity": 10
+  },
+  {
+    "name": "Pony",
+    "hit_points": 11,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 15,
+    "dexterity": 10
+  },
+  {
+    "name": "Priest",
+    "hit_points": 27,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 10
+  },
+  {
+    "name": "Pseudodragon",
+    "hit_points": 7,
+    "type": "dragon",
+    "size": "Tiny",
+    "strength": 6,
+    "dexterity": 15
+  },
+  {
+    "name": "Purple Worm",
+    "hit_points": 247,
+    "type": "monstrosity",
+    "size": "Gargantuan",
+    "strength": 28,
+    "dexterity": 7
+  },
+  {
+    "name": "Quasit",
+    "hit_points": 7,
+    "type": "fiend",
+    "size": "Tiny",
+    "strength": 5,
+    "dexterity": 17
+  },
+  {
+    "name": "Quipper",
+    "hit_points": 1,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 2,
+    "dexterity": 16
+  },
+  {
+    "name": "Rakshasa",
+    "hit_points": 110,
+    "type": "fiend",
+    "size": "Medium",
+    "strength": 14,
+    "dexterity": 17
+  },
+  {
+    "name": "Rat",
+    "hit_points": 1,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 2,
+    "dexterity": 11
+  },
+  {
+    "name": "Raven",
+    "hit_points": 1,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 2,
+    "dexterity": 14
+  },
+  {
+    "name": "Red Dragon Wyrmling",
+    "hit_points": 75,
+    "type": "dragon",
+    "size": "Medium",
+    "strength": 19,
+    "dexterity": 10
+  },
+  {
+    "name": "Reef Shark",
+    "hit_points": 22,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 14,
+    "dexterity": 13
+  },
+  {
+    "name": "Remorhaz",
+    "hit_points": 195,
+    "type": "monstrosity",
+    "size": "Huge",
+    "strength": 24,
+    "dexterity": 13
+  },
+  {
+    "name": "Rhinoceros",
+    "hit_points": 45,
+    "type": "beast",
+    "size": "Large",
+    "strength": 21,
+    "dexterity": 8
+  },
+  {
+    "name": "Riding Horse",
+    "hit_points": 13,
+    "type": "beast",
+    "size": "Large",
+    "strength": 16,
+    "dexterity": 10
+  },
+  {
+    "name": "Roc",
+    "hit_points": 248,
+    "type": "monstrosity",
+    "size": "Gargantuan",
+    "strength": 28,
+    "dexterity": 10
+  },
+  {
+    "name": "Roper",
+    "hit_points": 93,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 8
+  },
+  {
+    "name": "Rug of Smothering",
+    "hit_points": 33,
+    "type": "construct",
+    "size": "Large",
+    "strength": 17,
+    "dexterity": 14
+  },
+  {
+    "name": "Rust Monster",
+    "hit_points": 27,
+    "type": "monstrosity",
+    "size": "Medium",
+    "strength": 13,
+    "dexterity": 12
+  },
+  {
+    "name": "Saber-Toothed Tiger",
+    "hit_points": 52,
+    "type": "beast",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 14
+  },
+  {
+    "name": "Sahuagin",
+    "hit_points": 22,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 13,
+    "dexterity": 11
+  },
+  {
+    "name": "Salamander",
+    "hit_points": 90,
+    "type": "elemental",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 14
+  },
+  {
+    "name": "Satyr",
+    "hit_points": 31,
+    "type": "fey",
+    "size": "Medium",
+    "strength": 12,
+    "dexterity": 16
+  },
+  {
+    "name": "Scorpion",
+    "hit_points": 1,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 2,
+    "dexterity": 11
+  },
+  {
+    "name": "Scout",
+    "hit_points": 16,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 11,
+    "dexterity": 14
+  },
+  {
+    "name": "Sea Hag",
+    "hit_points": 52,
+    "type": "fey",
+    "size": "Medium",
+    "strength": 16,
+    "dexterity": 13
+  },
+  {
+    "name": "Sea Horse",
+    "hit_points": 1,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 1,
+    "dexterity": 12
+  },
+  {
+    "name": "Shadow",
+    "hit_points": 16,
+    "type": "undead",
+    "size": "Medium",
+    "strength": 6,
+    "dexterity": 14
+  },
+  {
+    "name": "Shambling Mound",
+    "hit_points": 136,
+    "type": "plant",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 8
+  },
+  {
+    "name": "Shield Guardian",
+    "hit_points": 142,
+    "type": "construct",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 8
+  },
+  {
+    "name": "Shrieker",
+    "hit_points": 13,
+    "type": "plant",
+    "size": "Medium",
+    "strength": 1,
+    "dexterity": 1
+  },
+  {
+    "name": "Silver Dragon Wyrmling",
+    "hit_points": 45,
+    "type": "dragon",
+    "size": "Medium",
+    "strength": 19,
+    "dexterity": 10
+  },
+  {
+    "name": "Skeleton",
+    "hit_points": 13,
+    "type": "undead",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 14
+  },
+  {
+    "name": "Solar",
+    "hit_points": 243,
+    "type": "celestial",
+    "size": "Large",
+    "strength": 26,
+    "dexterity": 22
+  },
+  {
+    "name": "Specter",
+    "hit_points": 22,
+    "type": "undead",
+    "size": "Medium",
+    "strength": 1,
+    "dexterity": 14
+  },
+  {
+    "name": "Spider",
+    "hit_points": 1,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 2,
+    "dexterity": 14
+  },
+  {
+    "name": "Spirit Naga",
+    "hit_points": 75,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 17
+  },
+  {
+    "name": "Sprite",
+    "hit_points": 2,
+    "type": "fey",
+    "size": "Tiny",
+    "strength": 3,
+    "dexterity": 18
+  },
+  {
+    "name": "Spy",
+    "hit_points": 27,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 15
+  },
+  {
+    "name": "Steam Mephit",
+    "hit_points": 21,
+    "type": "elemental",
+    "size": "Small",
+    "strength": 5,
+    "dexterity": 11
+  },
+  {
+    "name": "Stirge",
+    "hit_points": 2,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 4,
+    "dexterity": 16
+  },
+  {
+    "name": "Stone Giant",
+    "hit_points": 126,
+    "type": "giant",
+    "size": "Huge",
+    "strength": 23,
+    "dexterity": 15
+  },
+  {
+    "name": "Stone Golem",
+    "hit_points": 178,
+    "type": "construct",
+    "size": "Large",
+    "strength": 22,
+    "dexterity": 9
+  },
+  {
+    "name": "Storm Giant",
+    "hit_points": 230,
+    "type": "giant",
+    "size": "Huge",
+    "strength": 29,
+    "dexterity": 14
+  },
+  {
+    "name": "Succubus/Incubus",
+    "hit_points": 66,
+    "type": "fiend",
+    "size": "Medium",
+    "strength": 8,
+    "dexterity": 17
+  },
+  {
+    "name": "Swarm of Bats",
+    "hit_points": 22,
+    "type": "swarm of Tiny beasts",
+    "size": "Medium",
+    "strength": 5,
+    "dexterity": 15
+  },
+  {
+    "name": "Swarm of Beetles",
+    "hit_points": 22,
+    "type": "swarm of Tiny beasts",
+    "size": "Medium",
+    "strength": 3,
+    "dexterity": 13
+  },
+  {
+    "name": "Swarm of Centipedes",
+    "hit_points": 22,
+    "type": "swarm of Tiny beasts",
+    "size": "Medium",
+    "strength": 3,
+    "dexterity": 13
+  },
+  {
+    "name": "Swarm of Insects",
+    "hit_points": 22,
+    "type": "swarm of Tiny beasts",
+    "size": "Medium",
+    "strength": 3,
+    "dexterity": 13
+  },
+  {
+    "name": "Swarm of Poisonous Snakes",
+    "hit_points": 36,
+    "type": "swarm of Tiny beasts",
+    "size": "Medium",
+    "strength": 8,
+    "dexterity": 18
+  },
+  {
+    "name": "Swarm of Quippers",
+    "hit_points": 28,
+    "type": "swarm of Tiny beasts",
+    "size": "Medium",
+    "strength": 13,
+    "dexterity": 16
+  },
+  {
+    "name": "Swarm of Rats",
+    "hit_points": 24,
+    "type": "swarm of Tiny beasts",
+    "size": "Medium",
+    "strength": 9,
+    "dexterity": 11
+  },
+  {
+    "name": "Swarm of Ravens",
+    "hit_points": 24,
+    "type": "swarm of Tiny beasts",
+    "size": "Medium",
+    "strength": 6,
+    "dexterity": 14
+  },
+  {
+    "name": "Swarm of Spiders",
+    "hit_points": 22,
+    "type": "swarm of Tiny beasts",
+    "size": "Medium",
+    "strength": 3,
+    "dexterity": 13
+  },
+  {
+    "name": "Swarm of Wasps",
+    "hit_points": 22,
+    "type": "swarm of Tiny beasts",
+    "size": "Medium",
+    "strength": 3,
+    "dexterity": 13
+  },
+  {
+    "name": "Tarrasque",
+    "hit_points": 676,
+    "type": "monstrosity",
+    "size": "Gargantuan",
+    "strength": 30,
+    "dexterity": 11
+  },
+  {
+    "name": "Thug",
+    "hit_points": 32,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 15,
+    "dexterity": 11
+  },
+  {
+    "name": "Tiger",
+    "hit_points": 37,
+    "type": "beast",
+    "size": "Large",
+    "strength": 17,
+    "dexterity": 15
+  },
+  {
+    "name": "Treant",
+    "hit_points": 138,
+    "type": "plant",
+    "size": "Huge",
+    "strength": 23,
+    "dexterity": 8
+  },
+  {
+    "name": "Tribal Warrior",
+    "hit_points": 11,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 13,
+    "dexterity": 11
+  },
+  {
+    "name": "Triceratops",
+    "hit_points": 95,
+    "type": "beast",
+    "size": "Huge",
+    "strength": 22,
+    "dexterity": 9
+  },
+  {
+    "name": "Troll",
+    "hit_points": 84,
+    "type": "giant",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 13
+  },
+  {
+    "name": "Tyrannosaurus Rex",
+    "hit_points": 136,
+    "type": "beast",
+    "size": "Huge",
+    "strength": 25,
+    "dexterity": 10
+  },
+  {
+    "name": "Unicorn",
+    "hit_points": 67,
+    "type": "celestial",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 14
+  },
+  {
+    "name": "Vampire Spawn",
+    "hit_points": 82,
+    "type": "undead",
+    "size": "Medium",
+    "strength": 16,
+    "dexterity": 16
+  },
+  {
+    "name": "Vampire, Bat Form",
+    "hit_points": 144,
+    "type": "undead",
+    "size": "Medium",
+    "strength": 18,
+    "dexterity": 18
+  },
+  {
+    "name": "Vampire, Mist Form",
+    "hit_points": 144,
+    "type": "undead",
+    "size": "Medium",
+    "strength": 18,
+    "dexterity": 18
+  },
+  {
+    "name": "Vampire, Vampire Form",
+    "hit_points": 144,
+    "type": "undead",
+    "size": "Medium",
+    "strength": 18,
+    "dexterity": 18
+  },
+  {
+    "name": "Veteran",
+    "hit_points": 58,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 16,
+    "dexterity": 13
+  },
+  {
+    "name": "Violet Fungus",
+    "hit_points": 18,
+    "type": "plant",
+    "size": "Medium",
+    "strength": 3,
+    "dexterity": 1
+  },
+  {
+    "name": "Vrock",
+    "hit_points": 104,
+    "type": "fiend",
+    "size": "Large",
+    "strength": 17,
+    "dexterity": 15
+  },
+  {
+    "name": "Vulture",
+    "hit_points": 5,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 7,
+    "dexterity": 10
+  },
+  {
+    "name": "Warhorse",
+    "hit_points": 19,
+    "type": "beast",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 12
+  },
+  {
+    "name": "Warhorse Skeleton",
+    "hit_points": 22,
+    "type": "undead",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 12
+  },
+  {
+    "name": "Water Elemental",
+    "hit_points": 114,
+    "type": "elemental",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 14
+  },
+  {
+    "name": "Weasel",
+    "hit_points": 1,
+    "type": "beast",
+    "size": "Tiny",
+    "strength": 3,
+    "dexterity": 16
+  },
+  {
+    "name": "Werebear, Bear Form",
+    "hit_points": 135,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 19,
+    "dexterity": 10
+  },
+  {
+    "name": "Werebear, Human Form",
+    "hit_points": 135,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 19,
+    "dexterity": 10
+  },
+  {
+    "name": "Werebear, Hybrid Form",
+    "hit_points": 135,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 19,
+    "dexterity": 10
+  },
+  {
+    "name": "Wereboar, Boar Form",
+    "hit_points": 78,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 17,
+    "dexterity": 10
+  },
+  {
+    "name": "Wereboar, Human Form",
+    "hit_points": 78,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 17,
+    "dexterity": 10
+  },
+  {
+    "name": "Wereboar, Hybrid Form",
+    "hit_points": 78,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 17,
+    "dexterity": 10
+  },
+  {
+    "name": "Wererat, Human Form",
+    "hit_points": 33,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 15
+  },
+  {
+    "name": "Wererat, Hybrid Form",
+    "hit_points": 33,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 15
+  },
+  {
+    "name": "Wererat, Rat Form",
+    "hit_points": 33,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 10,
+    "dexterity": 15
+  },
+  {
+    "name": "Weretiger, Human Form",
+    "hit_points": 120,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 17,
+    "dexterity": 15
+  },
+  {
+    "name": "Weretiger, Hybrid Form",
+    "hit_points": 120,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 17,
+    "dexterity": 15
+  },
+  {
+    "name": "Weretiger, Tiger Form",
+    "hit_points": 120,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 17,
+    "dexterity": 15
+  },
+  {
+    "name": "Werewolf, Human Form",
+    "hit_points": 58,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 15,
+    "dexterity": 13
+  },
+  {
+    "name": "Werewolf, Hybrid Form",
+    "hit_points": 58,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 15,
+    "dexterity": 13
+  },
+  {
+    "name": "Werewolf, Wolf Form",
+    "hit_points": 58,
+    "type": "humanoid",
+    "size": "Medium",
+    "strength": 15,
+    "dexterity": 13
+  },
+  {
+    "name": "White Dragon Wyrmling",
+    "hit_points": 32,
+    "type": "dragon",
+    "size": "Medium",
+    "strength": 14,
+    "dexterity": 10
+  },
+  {
+    "name": "Wight",
+    "hit_points": 45,
+    "type": "undead",
+    "size": "Medium",
+    "strength": 15,
+    "dexterity": 14
+  },
+  {
+    "name": "Will-o'-Wisp",
+    "hit_points": 22,
+    "type": "undead",
+    "size": "Tiny",
+    "strength": 1,
+    "dexterity": 28
+  },
+  {
+    "name": "Winter Wolf",
+    "hit_points": 75,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 13
+  },
+  {
+    "name": "Wolf",
+    "hit_points": 11,
+    "type": "beast",
+    "size": "Medium",
+    "strength": 12,
+    "dexterity": 15
+  },
+  {
+    "name": "Worg",
+    "hit_points": 26,
+    "type": "monstrosity",
+    "size": "Large",
+    "strength": 16,
+    "dexterity": 13
+  },
+  {
+    "name": "Wraith",
+    "hit_points": 67,
+    "type": "undead",
+    "size": "Medium",
+    "strength": 6,
+    "dexterity": 16
+  },
+  {
+    "name": "Wyvern",
+    "hit_points": 110,
+    "type": "dragon",
+    "size": "Large",
+    "strength": 19,
+    "dexterity": 10
+  },
+  {
+    "name": "Xorn",
+    "hit_points": 73,
+    "type": "elemental",
+    "size": "Medium",
+    "strength": 17,
+    "dexterity": 10
+  },
+  {
+    "name": "Young Black Dragon",
+    "hit_points": 127,
+    "type": "dragon",
+    "size": "Large",
+    "strength": 19,
+    "dexterity": 14
+  },
+  {
+    "name": "Young Blue Dragon",
+    "hit_points": 152,
+    "type": "dragon",
+    "size": "Large",
+    "strength": 21,
+    "dexterity": 10
+  },
+  {
+    "name": "Young Brass Dragon",
+    "hit_points": 110,
+    "type": "dragon",
+    "size": "Large",
+    "strength": 19,
+    "dexterity": 10
+  },
+  {
+    "name": "Young Bronze Dragon",
+    "hit_points": 142,
+    "type": "dragon",
+    "size": "Large",
+    "strength": 21,
+    "dexterity": 10
+  },
+  {
+    "name": "Young Copper Dragon",
+    "hit_points": 119,
+    "type": "dragon",
+    "size": "Large",
+    "strength": 19,
+    "dexterity": 12
+  },
+  {
+    "name": "Young Gold Dragon",
+    "hit_points": 178,
+    "type": "dragon",
+    "size": "Large",
+    "strength": 23,
+    "dexterity": 14
+  },
+  {
+    "name": "Young Green Dragon",
+    "hit_points": 136,
+    "type": "dragon",
+    "size": "Large",
+    "strength": 19,
+    "dexterity": 12
+  },
+  {
+    "name": "Young Red Dragon",
+    "hit_points": 178,
+    "type": "dragon",
+    "size": "Large",
+    "strength": 23,
+    "dexterity": 10
+  },
+  {
+    "name": "Young Silver Dragon",
+    "hit_points": 168,
+    "type": "dragon",
+    "size": "Large",
+    "strength": 23,
+    "dexterity": 10
+  },
+  {
+    "name": "Young White Dragon",
+    "hit_points": 133,
+    "type": "dragon",
+    "size": "Large",
+    "strength": 18,
+    "dexterity": 10
+  },
+  {
+    "name": "Zombie",
+    "hit_points": 22,
+    "type": "undead",
+    "size": "Medium",
+    "strength": 13,
+    "dexterity": 6
+  }
+]
