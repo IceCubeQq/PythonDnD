@@ -1,0 +1,10 @@
+cloud_id       = "REPLACE_CLOUD_ID"
+folder_id      = "REPLACE_NEW_FOLDER_ID"
+zone           = "ru-central1-d"
+prefix         = "dnd-demo"
+bucket_name    = "replace-with-globally-unique-dnd-static-bucket"
+admin_cidr     = "192.0.2.1/32" # replace with your actual trusted IPv4 /32
+ssh_public_key = "ssh-ed25519 REPLACE_WITH_PUBLIC_KEY"
+image_id       = "REPLACE_UBUNTU_24_04_IMAGE_ID"
+artifact_tag   = "demo-v1"
+deploy_workload = false

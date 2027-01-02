@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+mkdir -p /etc/dnd
+if [[ ! -f /etc/dnd/app.env ]]; then
+  {
+    printf 'SECRET_KEY=%s\n' "$(openssl rand -hex 32)"
+    printf '%s\n' 'DEBUG=False' 'ALLOWED_HOSTS=${alb_ip},localhost,127.0.0.1' 'STATIC_URL=${static_url}' 'SQLITE_PATH=/data/db.sqlite3'
+  } > /etc/dnd/app.env
+fi
+if docker container inspect dndinfo-app >/dev/null 2>&1; then
+  docker start dndinfo-app
+else
+  trap 'docker logout cr.yandex >/dev/null 2>&1 || true' EXIT
+  curl --fail --silent --show-error --max-time 10 -H 'Metadata-Flavor: Google' http://169.254.169.254/computeMetadata/v1/instance/service-accounts/default/token |
+    python3 -c 'import json,sys; print(json.load(sys.stdin)["access_token"])' |
+    docker login --username iam --password-stdin cr.yandex >/dev/null
+  docker pull '${app_image}'
+  docker run -d --name dndinfo-app --restart unless-stopped --env-file /etc/dnd/app.env -v dnd-data:/data -p 8080:8080 '${app_image}'
+fi
